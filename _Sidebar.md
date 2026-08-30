@@ -8,4 +8,4 @@
 
 ## [高亮页面](https://github.com/WooHooDai/linkding-cn/wiki/%E9%AB%98%E4%BA%AE%E9%A1%B5%E9%9D%A2)
 
-## [自定义脚本](https://github.com/WooHooDai/linkding-cn/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%84%9A%E6%9C%AC)
+## [网站适配器](https://github.com/WooHooDai/linkding-cn/blob/main/docs/site-adapters.md)
